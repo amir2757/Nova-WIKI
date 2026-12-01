@@ -1,0 +1,950 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOVA Wiki - دانشنامه دنیای علم، فناوری، تاریخ و اندیشه">
+  <title>NOVA Wiki | دانشنامه جهان</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background Effects -->
+  <div class="ambient ambient-1"></div>
+  <div class="ambient ambient-2"></div>
+  <div class="noise"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">N<span>OVA</span></div>
+    <div class="loader-line">
+      <span></span>
+    </div>
+    <p>در حال آماده‌سازی دانش...</p>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+
+    <div class="header-inner">
+
+      <a href="#" class="logo">
+        <div class="logo-icon">N</div>
+        <div class="logo-text">
+          <strong>NOVA</strong>
+          <small>KNOWLEDGE UNIVERSE</small>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active">خانه</a>
+        <a href="#article" class="nav-link">دانشنامه</a>
+        <a href="#timeline" class="nav-link">تاریخچه</a>
+        <a href="#discover" class="nav-link">کشف مطالب</a>
+      </nav>
+
+      <div class="header-actions">
+
+        <button class="search-trigger" id="searchTrigger">
+          <span>⌕</span>
+          <span>جستجو در دانشنامه</span>
+          <kbd>⌘ K</kbd>
+        </button>
+
+        <button class="theme-toggle" id="themeToggle" title="تغییر تم">
+          ◐
+        </button>
+
+        <button class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="header-progress" id="headerProgress"></div>
+
+  </header>
+
+  <!-- Search Modal -->
+  <div class="search-overlay" id="searchOverlay">
+
+    <div class="search-modal">
+
+      <div class="search-modal-top">
+        <span class="search-icon">⌕</span>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="نام مقاله، شخص یا موضوع را بنویس..."
+          autocomplete="off"
+        >
+        <button id="searchClose">ESC</button>
+      </div>
+
+      <div class="search-results" id="searchResults">
+        <div class="search-hint">
+          برای جستجو، نام یک موضوع را تایپ کن.
+        </div>
+      </div>
+
+      <div class="search-footer">
+        <span>دانش همیشه در دسترس است.</span>
+        <span>NOVA SEARCH</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Hero -->
+  <main>
+
+    <section class="hero" id="home">
+
+      <div class="hero-grid">
+
+        <div class="hero-content reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            KNOWLEDGE WITHOUT LIMITS
+          </div>
+
+          <h1>
+            جهان را
+            <span class="gradient-text">بیشتر بدان.</span>
+          </h1>
+
+          <p class="hero-description">
+            دنیایی از دانش، کشف، ایده و داستان.
+            هر چیزی که می‌خواهی درباره جهان بدانی،
+            از اینجا شروع می‌شود.
+          </p>
+
+          <div class="hero-buttons">
+
+            <a href="#article" class="primary-btn">
+              شروع کاوش
+              <span>←</span>
+            </a>
+
+            <a href="#discover" class="secondary-btn">
+              کشف موضوعات
+            </a>
+
+          </div>
+
+          <div class="hero-stats">
+
+            <div class="stat">
+              <strong>01</strong>
+              <span>مقاله ویژه</span>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="stat">
+              <strong>∞</strong>
+              <span>دنیای دانش</span>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="stat">
+              <strong>24/7</strong>
+              <span>همیشه در دسترس</span>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="hero-visual reveal">
+
+          <div class="orbit orbit-1"></div>
+          <div class="orbit orbit-2"></div>
+          <div class="orbit orbit-3"></div>
+
+          <div class="hero-glow"></div>
+
+          <div class="hero-card">
+
+            <div class="hero-card-top">
+              <span>FEATURED ARTICLE</span>
+              <span class="live-dot"></span>
+            </div>
+
+            <div class="tesla-image">
+
+              <div class="image-overlay"></div>
+
+              <div class="tesla-portrait">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/7/79/Nikola_Tesla_circa_1890.jpeg"
+                  alt="تصویر تاریخی نیکولا تسلا"
+                  onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')"
+                >
+
+                <div class="fallback-text">
+                  <span>SCIENTIST</span>
+                  <strong>NIKOLA TESLA</strong>
+                  <small>1856 — 1943</small>
+                </div>
+              </div>
+
+              <div class="image-caption">
+                <span>THE MIND OF FUTURE</span>
+                <span>01 / 001</span>
+              </div>
+
+            </div>
+
+            <div class="hero-card-bottom">
+
+              <div>
+                <span class="category-tag">علم و فناوری</span>
+                <h3>مردی که آینده را تصور کرد</h3>
+                <p>داستان زندگی و ذهن شگفت‌انگیز نیکولا تسلا</p>
+              </div>
+
+              <a href="#article" class="circle-arrow">↗</a>
+
+            </div>
+
+          </div>
+
+          <div class="floating-chip chip-top">
+            <span class="chip-icon">✦</span>
+            <span>Explore ideas</span>
+          </div>
+
+          <div class="floating-chip chip-bottom">
+            <span class="chip-icon blue">⌁</span>
+            <span>Beyond limits</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-bottom-line">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-indicator">
+          <span></span>
+        </div>
+        <span>01 — KNOWLEDGE</span>
+      </div>
+
+    </section>
+
+    <!-- Category Strip -->
+    <section class="category-strip" id="discover">
+
+      <div class="section-container">
+
+        <div class="section-heading reveal">
+
+          <div>
+            <div class="section-label">EXPLORE THE UNIVERSE</div>
+            <h2>دروازه‌ای به <span class="gradient-text">دانش</span></h2>
+          </div>
+
+          <p>
+            موضوعی را انتخاب کن و وارد دنیای آن شو.
+          </p>
+
+        </div>
+
+        <div class="categories-grid">
+
+          <a href="#article" class="category-card category-science reveal">
+            <div class="category-number">01</div>
+            <div class="category-icon">⌬</div>
+            <h3>علم و فناوری</h3>
+            <p>فیزیک، مهندسی، اختراعات و آینده</p>
+            <span class="category-arrow">↗</span>
+          </a>
+
+          <a href="#article" class="category-card category-history reveal">
+            <div class="category-number">02</div>
+            <div class="category-icon">◷</div>
+            <h3>تاریخ</h3>
+            <p>گذشته‌ای که دنیای امروز را ساخته</p>
+            <span class="category-arrow">↗</span>
+          </a>
+
+          <a href="#article" class="category-card category-people reveal">
+            <div class="category-number">03</div>
+            <div class="category-icon">◉</div>
+            <h3>شخصیت‌ها</h3>
+            <p>زندگی افراد تأثیرگذار در جهان</p>
+            <span class="category-arrow">↗</span>
+          </a>
+
+          <a href="#article" class="category-card category-space reveal">
+            <div class="category-number">04</div>
+            <div class="category-icon">✧</div>
+            <h3>جهان و فضا</h3>
+            <p>کهکشان‌ها، سیارات و رازهای هستی</p>
+            <span class="category-arrow">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Featured Article -->
+    <section class="article-section" id="article">
+
+      <div class="section-container">
+
+        <div class="article-layout">
+
+          <!-- Sidebar -->
+          <aside class="article-sidebar reveal">
+
+            <div class="sidebar-sticky">
+
+              <div class="sidebar-title">
+                <span class="sidebar-dot"></span>
+                <span>در این مقاله</span>
+              </div>
+
+              <nav class="toc" id="toc">
+
+                <a href="#intro" class="toc-link active">معرفی تسلا</a>
+                <a href="#childhood" class="toc-link">کودکی و خانواده</a>
+                <a href="#education" class="toc-link">تحصیلات</a>
+                <a href="#america" class="toc-link">مهاجرت به آمریکا</a>
+                <a href="#war" class="toc-link">جنگ جریان‌ها</a>
+                <a href="#inventions" class="toc-link">اختراعات</a>
+                <a href="#wardenclyffe" class="toc-link">برج واردنکلیف</a>
+                <a href="#personality" class="toc-link">شخصیت تسلا</a>
+                <a href="#death" class="toc-link">سال‌های پایانی</a>
+                <a href="#legacy" class="toc-link">میراث تسلا</a>
+
+              </nav>
+
+              <div class="sidebar-note">
+                <span>✦</span>
+                <p>هر کشف بزرگ، با یک سؤال آغاز می‌شود.</p>
+              </div>
+
+            </div>
+
+          </aside>
+
+          <!-- Article Content -->
+          <article class="article-content">
+
+            <div class="article-header reveal">
+
+              <div class="article-meta">
+                <span class="category-tag">زندگی‌نامه</span>
+                <span class="meta-divider"></span>
+                <span>زمان مطالعه: ۱۲ دقیقه</span>
+              </div>
+
+              <h2>
+                نیکولا تسلا؛
+                <span class="gradient-text">مردی که آینده را زودتر از زمان خود دید</span>
+              </h2>
+
+              <p class="article-lead">
+                از ذهنی که میدان‌های الکتریکی را تصور می‌کرد تا اختراعاتی
+                که مسیر تمدن را تغییر دادند؛ داستان زندگی یکی از بزرگ‌ترین
+                مهندسان تاریخ.
+              </p>
+
+              <div class="article-author">
+
+                <div class="author-avatar">N</div>
+
+                <div>
+                  <strong>NOVA Editorial</strong>
+                  <span>دانشنامه علم و تاریخ</span>
+                </div>
+
+                <button class="share-btn" id="shareBtn">
+                  ↗ اشتراک‌گذاری
+                </button>
+
+              </div>
+
+            </div>
+
+            <div class="article-cover reveal">
+
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/79/Nikola_Tesla_circa_1890.jpeg"
+                alt="نیکولا تسلا"
+                onerror="this.style.display='none';this.parentElement.classList.add('cover-fallback')"
+              >
+
+              <div class="cover-overlay"></div>
+
+              <div class="cover-text">
+                <span>THE INVENTOR</span>
+                <strong>NIKOLA TESLA</strong>
+                <span>1856 — 1943</span>
+              </div>
+
+              <div class="cover-corner">NOVA / ARCHIVE 001</div>
+
+            </div>
+
+            <!-- Introduction -->
+            <div class="article-block reveal" id="intro">
+
+              <div class="block-heading">
+                <span class="block-number">01</span>
+                <h3>تسلا چه کسی بود؟</h3>
+              </div>
+
+              <p>
+                نیکولا تسلا یکی از تأثیرگذارترین مخترعان و مهندسان
+                تاریخ بود. او با پژوهش‌های خود در زمینه برق، موتورهای
+                الکتریکی و سیستم جریان متناوب، نقش مهمی در شکل‌گیری
+                فناوری مدرن ایفا کرد.
+              </p>
+
+              <p>
+                ذهن خلاق او به دنبال راه‌هایی بود که انرژی و اطلاعات
+                بتوانند با روش‌هایی متفاوت و کارآمدتر منتقل شوند.
+                بسیاری از ایده‌های تسلا در زمان خودش بسیار پیشرفته
+                بودند و بعضی از آن‌ها الهام‌بخش فناوری‌های نسل‌های بعد شدند.
+              </p>
+
+              <div class="quote-box">
+                <div class="quote-mark">“</div>
+                <p>
+                  اگر می‌خواهید رازهای جهان را پیدا کنید،
+                  از دید انرژی، فرکانس و ارتعاش به آن نگاه کنید.
+                </p>
+                <span>— جمله‌ای مشهور که به تسلا نسبت داده می‌شود؛ انتساب آن قطعی نیست.</span>
+              </div>
+
+            </div>
+
+            <!-- Childhood -->
+            <div class="article-block reveal" id="childhood">
+
+              <div class="block-heading">
+                <span class="block-number">02</span>
+                <h3>کودکی و خانواده</h3>
+              </div>
+
+              <p>
+                تسلا در ۱۰ ژوئیه ۱۸۵۶ در روستای اسمیلجان متولد شد.
+                او در خانواده‌ای صرب رشد کرد. پدرش میلوتین، کشیش بود
+                و مادرش جوکا استعداد زیادی در ساخت ابزارهای خانگی داشت.
+              </p>
+
+              <p>
+                تسلا از کودکی به پدیده‌های طبیعی و سازوکار وسایل
+                علاقه‌مند بود. قدرت تصور ذهنی و حافظه او از ویژگی‌هایی
+                بود که بعدها در مسیر اختراع به کمکش آمد.
+              </p>
+
+              <div class="info-card">
+                <div class="info-card-icon">✦</div>
+                <div>
+                  <strong>یک نکته جالب</strong>
+                  <p>
+                    تسلا گزارش کرده بود که برخی ایده‌ها و طرح‌های دستگاه‌ها
+                    را پیش از ساخت، با جزئیات در ذهن خود تجسم می‌کرد.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Education -->
+            <div class="article-block reveal" id="education">
+
+              <div class="block-heading">
+                <span class="block-number">03</span>
+                <h3>تحصیلات و مسیر علمی</h3>
+              </div>
+
+              <p>
+                تسلا در سال ۱۸۷۵ وارد مؤسسه پلی‌تکنیک گراتس در اتریش
+                شد و در زمینه مهندسی و علوم فنی مطالعه کرد. او به ماشین‌های
+                الکتریکی و امکان توسعه موتورهای کارآمدتر علاقه داشت.
+              </p>
+
+              <p>
+                با وجود اینکه تحصیلات دانشگاهی خود را به پایان نرساند،
+                مطالعه گسترده و تجربه‌های کاری باعث شد به یکی از مهندسان
+                برجسته عصر برق تبدیل شود.
+              </p>
+
+            </div>
+
+            <!-- America -->
+            <div class="article-block reveal" id="america">
+
+              <div class="block-heading">
+                <span class="block-number">04</span>
+                <h3>مهاجرت به آمریکا</h3>
+              </div>
+
+              <p>
+                تسلا در سال ۱۸۸۴ به آمریکا مهاجرت کرد. او وارد دنیایی شد
+                که صنعت برق در آن به سرعت در حال رشد بود و فرصت‌های بزرگی
+                برای مهندسان و مخترعان وجود داشت.
+              </p>
+
+              <p>
+                او مدتی با توماس ادیسون همکاری کرد؛ اما اختلاف دیدگاه‌های
+                فنی، به‌ویژه درباره سیستم‌های برق، باعث شد مسیر حرفه‌ای
+                خود را جدا ادامه دهد.
+              </p>
+
+            </div>
+
+            <!-- War of currents -->
+            <div class="article-block reveal" id="war">
+
+              <div class="block-heading">
+                <span class="block-number">05</span>
+                <h3>جنگ جریان‌ها</h3>
+              </div>
+
+              <p>
+                یکی از مهم‌ترین رقابت‌های تاریخ فناوری، اختلاف میان
+                جریان مستقیم (DC) و جریان متناوب (AC) بود.
+                تسلا از سیستم جریان متناوب حمایت می‌کرد؛ سیستمی که
+                انتقال برق در مسافت‌های طولانی را با استفاده از
+                ترانسفورماتورها عملی‌تر می‌کرد.
+              </p>
+
+              <div class="comparison">
+
+                <div class="comparison-card dc">
+                  <div class="comparison-label">DC</div>
+                  <h4>جریان مستقیم</h4>
+                  <div class="wave dc-wave"></div>
+                  <p>حرکت جریان در یک جهت</p>
+                </div>
+
+                <div class="comparison-card ac">
+                  <div class="comparison-label">AC</div>
+                  <h4>جریان متناوب</h4>
+                  <div class="wave ac-wave"></div>
+                  <p>تغییر جهت جریان در طول زمان</p>
+                </div>
+
+              </div>
+
+              <p>
+                فناوری‌های جریان متناوب تسلا و همکاری او با جورج
+                وستینگهاوس به گسترش این سیستم کمک کردند و نقش
+                مهمی در توسعه شبکه برق مدرن داشتند.
+              </p>
+
+            </div>
+
+            <!-- Inventions -->
+            <div class="article-block reveal" id="inventions">
+
+              <div class="block-heading">
+                <span class="block-number">06</span>
+                <h3>اختراعات و دستاوردها</h3>
+              </div>
+
+              <p>
+                تسلا در طول زندگی خود روی طیف گسترده‌ای از فناوری‌ها
+                کار کرد. بعضی از مهم‌ترین دستاوردهای او شامل موارد زیر هستند:
+              </p>
+
+              <div class="inventions-grid">
+
+                <div class="invention-card">
+                  <div class="invention-icon">ϟ</div>
+                  <span>01</span>
+                  <h4>موتور القایی</h4>
+                  <p>توسعه موتورهای جریان متناوب و سیستم میدان مغناطیسی دوار.</p>
+                </div>
+
+                <div class="invention-card">
+                  <div class="invention-icon">⌁</div>
+                  <span>02</span>
+                  <h4>سیم‌پیچ تسلا</h4>
+                  <p>دستگاهی برای آزمایش ولتاژهای بالا و پدیده‌های الکتریکی.</p>
+                </div>
+
+                <div class="invention-card">
+                  <div class="invention-icon">⌘</div>
+                  <span>03</span>
+                  <h4>کنترل رادیویی</h4>
+                  <p>نمایش قایق کنترل‌شونده با امواج رادیویی در سال ۱۸۹۸.</p>
+                </div>
+
+                <div class="invention-card">
+                  <div class="invention-icon">◈</div>
+                  <span>04</span>
+                  <h4>سیستم چندفاز AC</h4>
+                  <p>فناوری مؤثر در تولید و انتقال انرژی الکتریکی.</p>
+                </div>
+
+              </div>
+
+            </div>
+
+            <!-- Wardenclyffe -->
+            <div class="article-block reveal" id="wardenclyffe">
+
+              <div class="block-heading">
+                <span class="block-number">07</span>
+                <h3>برج واردنکلیف؛ رؤیای انتقال بی‌سیم</h3>
+              </div>
+
+              <p>
+                تسلا پروژه برج واردنکلیف را با هدف توسعه ارتباطات
+                بی‌سیم در مقیاس جهانی آغاز کرد. او رؤیای ایجاد
+                یک سیستم ارتباطی گسترده و امکان انتقال انرژی بدون سیم
+                را در سر داشت.
+              </p>
+
+              <p>
+                کمبود سرمایه، مشکلات فنی و دشواری‌های تجاری باعث
+                توقف پروژه شد. برج واردنکلیف هرگز به شکل موردنظر
+                تسلا به بهره‌برداری نرسید.
+              </p>
+
+              <div class="info-card warning-card">
+                <div class="info-card-icon">⚡</div>
+                <div>
+                  <strong>یک رؤیای بزرگ، یک پروژه ناتمام</strong>
+                  <p>
+                    واردنکلیف یکی از مشهورترین پروژه‌های ناتمام
+                    تاریخ فناوری است.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Personality -->
+            <div class="article-block reveal" id="personality">
+
+              <div class="block-heading">
+                <span class="block-number">08</span>
+                <h3>شخصیت و سبک زندگی</h3>
+              </div>
+
+              <p>
+                تسلا زندگی خود را تا حد زیادی وقف تحقیق و اختراع کرده بود.
+                او شخصیتی دقیق، خلاق و گاهی بسیار غیرمعمول داشت.
+                به تمرکز، مطالعه و کار طولانی اهمیت می‌داد و بخش
+                بزرگی از زندگی شخصی خود را محدود کرد.
+              </p>
+
+              <p>
+                او هرگز ازدواج نکرد و علاقه زیادی به ادبیات،
+                طبیعت و تفکر علمی داشت.
+              </p>
+
+            </div>
+
+            <!-- Death -->
+            <div class="article-block reveal" id="death">
+
+              <div class="block-heading">
+                <span class="block-number">09</span>
+                <h3>سال‌های پایانی و مرگ</h3>
+              </div>
+
+              <p>
+                تسلا در سال‌های پایانی زندگی خود با مشکلات مالی
+                مواجه شد و در هتل‌های نیویورک زندگی می‌کرد.
+                با وجود این شرایط، همچنان به ایده‌پردازی و
+                فعالیت ذهنی ادامه می‌داد.
+              </p>
+
+              <p>
+                او در ۷ ژانویه ۱۹۴۳ در هتل نیویورکر نیویورک
+                درگذشت. تسلا هنگام مرگ ۸۶ سال داشت.
+              </p>
+
+            </div>
+
+            <!-- Legacy -->
+            <div class="article-block reveal" id="legacy">
+
+              <div class="block-heading">
+                <span class="block-number">10</span>
+                <h3>میراثی که باقی ماند</h3>
+              </div>
+
+              <p>
+                تأثیر تسلا بر صنعت برق و فناوری مدرن، از مهم‌ترین
+                بخش‌های میراث اوست. توسعه موتورهای القایی و
+                سیستم‌های چندفاز جریان متناوب به شکل‌گیری
+                زیرساخت‌های برق مدرن کمک کرد.
+              </p>
+
+              <p>
+                نام تسلا امروزه نماد خلاقیت، مهندسی و ایده‌های
+                پیشرو است. داستان او همچنان الهام‌بخش کسانی است
+                که می‌خواهند مرزهای دانش و فناوری را گسترش دهند.
+              </p>
+
+              <div class="final-quote">
+                <div class="final-quote-line"></div>
+                <p>
+                  بعضی انسان‌ها فقط در زمان خود زندگی نمی‌کنند؛
+                  آن‌ها آینده را تصور می‌کنند.
+                </p>
+                <span>NOVA — KNOWLEDGE ARCHIVE</span>
+              </div>
+
+            </div>
+
+            <!-- Article Footer -->
+            <div class="article-footer">
+
+              <div class="article-tags">
+                <span>برچسب‌ها:</span>
+                <a href="#discover">تسلا</a>
+                <a href="#discover">اختراعات</a>
+                <a href="#discover">علم</a>
+                <a href="#discover">برق</a>
+              </div>
+
+              <div class="article-feedback">
+                <p>این مقاله برایت مفید بود؟</p>
+                <button id="likeBtn">♡ مفید بود</button>
+              </div>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline-section" id="timeline">
+
+      <div class="section-container">
+
+        <div class="section-heading reveal">
+
+          <div>
+            <div class="section-label">A LIFE THROUGH TIME</div>
+            <h2>خط زمانی <span class="gradient-text">زندگی تسلا</span></h2>
+          </div>
+
+          <p>سفری در مهم‌ترین لحظات زندگی یک مخترع.</p>
+
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-year">1856</span>
+            <div class="timeline-content">
+              <h3>تولد</h3>
+              <p>تولد نیکولا تسلا در روستای اسمیلجان.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-year">1875</span>
+            <div class="timeline-content">
+              <h3>آغاز تحصیلات مهندسی</h3>
+              <p>ورود به مؤسسه پلی‌تکنیک گراتس و مطالعه علوم فنی.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-year">1884</span>
+            <div class="timeline-content">
+              <h3>مهاجرت به آمریکا</h3>
+              <p>ورود به نیویورک و آغاز مسیر حرفه‌ای در آمریکا.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-year">1888</span>
+            <div class="timeline-content">
+              <h3>موتور القایی</h3>
+              <p>ارائه و معرفی فناوری موتور القایی و سیستم چندفاز AC.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-year">1898</span>
+            <div class="timeline-content">
+              <h3>قایق کنترل رادیویی</h3>
+              <p>نمایش فناوری کنترل از راه دور با امواج رادیویی.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <span class="timeline-year">1901</span>
+            <div class="timeline-content">
+              <h3>آغاز واردنکلیف</h3>
+              <p>شروع ساخت پروژه بزرگ ارتباط بی‌سیم در نیویورک.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <span class="timeline-year">1943</span>
+            <div class="timeline-content">
+              <h3>پایان زندگی</h3>
+              <p>درگذشت نیکولا تسلا در نیویورک در سن ۸۶ سالگی.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- More Articles -->
+    <section class="more-section">
+
+      <div class="section-container">
+
+        <div class="section-heading reveal">
+
+          <div>
+            <div class="section-label">KEEP EXPLORING</div>
+            <h2>به مسیر <span class="gradient-text">کشف ادامه بده</span></h2>
+          </div>
+
+          <a href="#home" class="view-all">
+            بازگشت به بالا ↑
+          </a>
+
+        </div>
+
+        <div class="more-grid">
+
+          <a href="#article" class="more-card reveal">
+            <div class="more-card-visual visual-1">
+              <span>01</span>
+              <div class="visual-symbol">ϟ</div>
+            </div>
+            <div class="more-card-info">
+              <span>SCIENCE</span>
+              <h3>عصر الکتریسیته</h3>
+              <span class="more-arrow">↗</span>
+            </div>
+          </a>
+
+          <a href="#article" class="more-card reveal">
+            <div class="more-card-visual visual-2">
+              <span>02</span>
+              <div class="visual-symbol">◈</div>
+            </div>
+            <div class="more-card-info">
+              <span>HISTORY</span>
+              <h3>انقلاب صنعتی</h3>
+              <span class="more-arrow">↗</span>
+            </div>
+          </a>
+
+          <a href="#article" class="more-card reveal">
+            <div class="more-card-visual visual-3">
+              <span>03</span>
+              <div class="visual-symbol">✧</div>
+            </div>
+            <div class="more-card-info">
+              <span>INVENTORS</span>
+              <h3>مخترعان بزرگ جهان</h3>
+              <span class="more-arrow">↗</span>
+            </div>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+
+    <div class="section-container">
+
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">N</div>
+            <div class="logo-text">
+              <strong>NOVA</strong>
+              <small>KNOWLEDGE UNIVERSE</small>
+            </div>
+          </a>
+
+          <p>
+            دانش، آغاز هر تغییر بزرگ است.
+            به کشف جهان ادامه بده.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <span>دانشنامه</span>
+            <a href="#article">مقالات</a>
+            <a href="#timeline">تاریخ</a>
+            <a href="#discover">موضوعات</a>
+          </div>
+
+          <div>
+            <span>دسترسی</span>
+            <a href="#home">صفحه اصلی</a>
+            <a href="#article">مطالعه</a>
+            <a href="#discover">کاوش</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 NOVA WIKI — ALL RIGHTS RESERVED</span>
+        <span>MADE FOR THE CURIOUS.</span>
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop">↑</button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
